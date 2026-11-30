@@ -25,6 +25,7 @@ dockers:
       - ghcr.io/shopify/hansel:{{ .Version }}-amd64
     build_flag_templates:
       - --platform=linux/amd64
+      - --provenance=false
       - --no-cache
       - --label=org.opencontainers.image.title={{ .ProjectName }}
       - --label=org.opencontainers.image.description={{ .ProjectName }}
@@ -40,6 +41,7 @@ dockers:
       - ghcr.io/shopify/hansel:{{ .Version }}-arm64
     build_flag_templates:
       - --platform=linux/arm64/v8
+      - --provenance=false
       - --no-cache
       - --label=org.opencontainers.image.title={{ .ProjectName }}
       - --label=org.opencontainers.image.description={{ .ProjectName }}
