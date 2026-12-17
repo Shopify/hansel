@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/goreleaser/nfpm/v2 v2.49.2
 	github.com/stretchr/testify v1.12.1
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.2
 	golang.org/x/sync v0.25.0
 )
 
